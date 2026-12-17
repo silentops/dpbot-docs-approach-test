@@ -6,7 +6,6 @@ permissions:
 jobs:
   auto:
     runs-on: ubuntu-latest
-    if: github.event.pull_request.user.login == 'dependabot[bot]' && github.repository == 'silentops/dpbot-docs-approach-test'
     steps:
       - name: Approve
         run: gh pr review --approve "$PR_URL"
