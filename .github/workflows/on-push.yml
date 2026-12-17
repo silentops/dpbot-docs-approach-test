@@ -1,0 +1,10 @@
+name: on-push
+# Marker: a run of this workflow proves a push to main triggered workflows.
+on:
+  push:
+    branches: [main]
+jobs:
+  marker:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "push to main observed"
